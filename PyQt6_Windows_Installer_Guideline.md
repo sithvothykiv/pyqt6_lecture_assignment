@@ -1,11 +1,11 @@
 # PyQt6 Guideline: Packaging Your Application into a Windows Installer
 
-> **Course Level:** Beginner / Introductory PyQt6  
-> **Goal:** Turn a basic PyQt6 Python script (`.py`) into a professional Windows Setup Installer (`MyApp_Setup.exe`) that any Windows user can install—**without needing Python installed**.
+> **Course:** Basic / Intro to PyQt6  
+> **Goal:** Turn a basic PyQt6 Python script (`.py`) into a Windows Setup Installer (`MyApp_Setup.exe`) that any Windows user can install—**without needing Python installed**.
 
 ---
 
-## 1. Big Picture: How Python Packaging Works
+## 1. How Python Packaging Works
 
 Python scripts cannot run directly on a regular user's Windows PC because Windows does not come with Python or PyQt6 pre-installed.
 
@@ -26,7 +26,7 @@ To distribute your app like a real Windows program (with a Setup Wizard, Start M
 
 ---
 
-## 2. Step 0: Prepare Your PyQt6 Project
+## 2. Prepare Your PyQt6 Project
 
 Before packaging, organize your project cleanly so images, icons, and `.ui` files are not lost when bundled.
 
