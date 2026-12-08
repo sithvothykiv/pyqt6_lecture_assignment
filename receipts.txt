@@ -1,0 +1,1 @@
+[2026-12-07 21:45:00] Cashier: admin | coffee x4 ($10.00) | Subtotal: $10.00 | Discount: -$0.00 | Total: $10.00
